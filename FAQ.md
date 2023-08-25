@@ -2,14 +2,14 @@
 <details open>
 <summary><b>Answer</b></summary>
 
-It's a project that shows how to create a Vanity URL shortening service using just AWS S3 Static Website Hosting and Route 53 with no other dependencies.
+It's a project that shows how to create a [Vanity URL shortening Service](https://www.seobility.net/en/wiki/Vanity_URL) using just AWS S3 Static Website Hosting and Route 53 with no other dependencies.
 </details>
 
 #### What scripting language does this use?
 <details>
 <summary><b>Answer</b></summary>
 
-This project was built using Terraform 1x in IntelliJ IDEA with the Terraform plugin. It also includes CLI scripts written in Batch and Bash to manage the URL shortening service more easily from Windows, Linux, and macOS.
+This project was built using Terraform 1x in IntelliJ IDEA with the Terraform plugin. It also includes CLI scripts written in Batch and Bash to manage the vanity URL shortening service more easily from Windows, Linux, and macOS.
 </details>
 
 #### Seeing weird characters or dark colors in the output?
