@@ -20,3 +20,10 @@ If using git bash on Windows, there may be characters like `[1m←[34m.....←[0
 
 Reference: https://github.com/aws/aws-cli/issues/1422
 </details>
+
+#### Getting command not recognized/found with certain URLs when creating a new shortlink?
+<details>
+<summary><b>Answer</b></summary>
+
+When getting command not recognized/found with certain URLs during the creation of a new shortlink, make sure to quote the URL. Quoting the URL is usually not required except when the URL contains certain special characters like the Ampersand `&`.
+</details>
